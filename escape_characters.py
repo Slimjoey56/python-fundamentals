@@ -1,27 +1,23 @@
-#Escape Characters in Python Strings: Newlines, Tabs, and Quotes (\n, \t)
+"""Escape sequences (\\n, \\t, \\", \\') and triple-quoted strings."""
 
-#using newline
+# \n starts a new line.
+split_string = "This string has been\nsplit over\nseveral\nlines"
+print(split_string)
 
-splitString = "This string has been\nsplit over\nseveral\nlines"
-print(splitString)
+# \t inserts a tab.
+tabbed_string = "1\t2\t3\t4\t5"
+print(tabbed_string)
 
-#using tabs
-tabbedString = "1\t2\t3\t4\ts"
-print(tabbedString)
-   #using quote
-print('The pet owner said "No,no,\'e\'s uh,...he\'s resting".' )
+# Escaping lets a string contain the same quote character that delimits it.
+print('The pet shop owner said "No, no, \'e\'s uh,... he\'s resting".')
+print("The pet shop owner said \"No, no, 'e's uh,... he's resting\".")
 
-# or
+# Triple quotes allow both kinds of quote without any escaping...
+print("""The pet shop owner said "No, no, 'e's uh,... he's resting".""")
 
-print("The Pet show oner said \"No, no, 'e's uh,... he's resting\".")
-
-#using tripple quotes
-
-print("""The pet shop owner said "No, no, 'e's uh,... hes resting".""")
-
-anothersplitstring = """This String has been
-Split over
+# ...and can span several lines; the line breaks become part of the string.
+another_split_string = """This string has been
+split over
 several
 lines"""
-
-print(anothersplitstring)
+print(another_split_string)

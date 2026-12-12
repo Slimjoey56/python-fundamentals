@@ -1,28 +1,27 @@
-#Backwards Slicing Techniques:
-# Using Negative Steps to Reverse Python Strings
+"""Negative steps: slicing a string backwards to reverse it."""
+
 letters = "abcdefghijklmnopqrstuvwxyz"
 
+# With a negative step the slice runs from start down towards stop.
+# Stop is excluded, so index 0 ("a") is missing here.
 backwards = letters[25:0:-1]
-print(backwards)
+print(backwards)  # zyxw...cb
 
-#mini challenge : using the letters
-# from the video, add some code to create the following slices
-#1.Create a slice that produces the character qpo
+# Mini challenge 1: produce "qpo".
 print(letters[16:-13:-1])
-#or
-print(letters[16:13:-1])
-#slice string to produce edcba
+print(letters[16:13:-1])  # same result with positive indexes
+
+# Mini challenge 2: produce "edcba".
 print(letters[4:-27:-1])
-#or
-print(letters[4::-1])
-#slice  the string to produce the last 8 characters , in reverse order
+print(letters[4::-1])  # omitting stop runs all the way to the beginning
+
+# Mini challenge 3: the last 8 characters in reverse order ("zyxwvuts").
 print(letters[25:-9:-1])
-#or
 print(letters[-1:17:-1])
-#or
 print(letters[-1:-9:-1])
 
-print(letters[-4:])
-print(letters[-1:])
-print(letters[:1])
-print(letters[0])
+# Useful idioms
+print(letters[-4:])  # last 4 characters: wxyz
+print(letters[-1:])  # last character as a string: z
+print(letters[:1])   # first character as a string: a
+print(letters[0])    # first character by index: a

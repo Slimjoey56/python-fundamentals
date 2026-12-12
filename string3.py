@@ -1,18 +1,21 @@
-# Unlocking Negative Indexing: Accessing String Characters
-# from the End in Python
-#          01234567891234
-parrot =  "Norwegian Blue"
+"""Negative indexing: counting characters from the end of a string.
+
+parrot[-1] is the last character and parrot[-len(parrot)] is the first.
+"""
+
+#          01234567890123
+parrot = "Norwegian Blue"
 print(parrot)
 
-#using negative indexing
-print(parrot[-1])
-print(parrot[-14])
+print(parrot[-1])   # e  (last character)
+print(parrot[-14])  # N  (first character)
 
 print()
-#use negative indexing to print "we win" mini challenge
-print(parrot[-11])
-print(parrot[-1])
-print(parrot[-5])
-print(parrot[-11])
-print(parrot[-8])
-print(parrot[-6])
+
+# Mini challenge: print "we win" using only negative indexes.
+print(parrot[-11])  # w
+print(parrot[-1])   # e
+print(parrot[-5])   # (space)
+print(parrot[-11])  # w
+print(parrot[-8])   # i
+print(parrot[-6])   # n

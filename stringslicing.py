@@ -1,24 +1,23 @@
-#String Slicing: Extracting Substrings with Start,
-# Stop, and Step Values in Python
-#          01234567891234
-parrot =  "Norwegian Blue"
+"""String slicing with start and stop positions.
 
-#formular for slicing in python:
-#[start:stop:step]
+The syntax is text[start:stop:step]. The slice includes start but stops
+*before* stop. Omitting start means "from the beginning"; omitting stop means
+"to the end".
+"""
 
+#          01234567890123
+parrot = "Norwegian Blue"
 
-#slicing without a step
-#note [start:stop] it start from index 0
-#and the stop index is not included
-print(parrot[0:6]) #Norweg
-print(parrot[3:5])
-print(parrot[0:9])
-print(parrot[:9])
+print(parrot[0:6])  # Norweg
+print(parrot[3:5])  # we
+print(parrot[0:9])  # Norwegian
+print(parrot[:9])   # Norwegian (start defaults to 0)
 
-#mini challenge slice to produce the word Blue
-print(parrot[10:14])
-print(parrot[10:])
+# Mini challenge: slice out the word "Blue".
+print(parrot[10:14])  # Blue
+print(parrot[10:])    # Blue (stop defaults to the end)
 
+# Splitting at any index and joining the halves gives back the original string.
 print(parrot[:6] + parrot[6:])
 
-print(parrot[:])
+print(parrot[:])  # a full slice, i.e. the whole string

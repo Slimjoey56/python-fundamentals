@@ -1,15 +1,16 @@
-#different ways to write a string
-print("Today is a good day to learn Python")
-print('python is fun')
-print("python's string are easy to use")
-print('We can even include "quotes" in Strings ')
+"""Writing string literals and joining strings together."""
 
-#concatination of strings
+# Single and double quotes are interchangeable; pick the one that avoids escaping.
+print("Today is a good day to learn Python")
+print('Python is fun')
+print("Python's strings are easy to use")
+print('We can even include "quotes" in strings')
+
+# The + operator concatenates strings.
 print("hello" + " world")
 
-greeting= "Hello"
-name= input("Please Enter your name ")
+greeting = "Hello"
+name = input("Please enter your name: ")
 
-#if we want a space we can add that too
-
-print(greeting +' '+ name)
+# Concatenation adds no spaces, so include one explicitly.
+print(greeting + " " + name)

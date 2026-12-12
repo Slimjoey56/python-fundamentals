@@ -1,23 +1,25 @@
-#Understanding String Operators: Concatenation,
-# Multiplication, and 'in' in Python
+"""Operators that work on strings: +, * and the membership test "in"."""
+
 string1 = "he's "
 string2 = "probably "
 string3 = "pining "
-string4= "for the "
-string5 =  "fjords"
+string4 = "for the "
+string5 = "fjords"
 
+# + joins strings.
 print(string1 + string2 + string3 + string4 + string5)
 
-print("he's "  "probably "  "pining "  "for the "  "fjords")
+# Adjacent string literals are joined automatically, even without +.
+print("he's " "probably " "pining " "for the " "fjords")
 
+# * repeats a string.
 print("hello " * 5)
+print("hello " * (5 + 4))
+print("hello " * 5 + "4")  # * is applied before +
 
-print("hello "  * (5+4))
-print("hello " * 5 + "4")
-
-#using in
-today =  "friday"
-print("day" in today) #true
-print("fri" in today) #true
-print("thur" in today ) #false
-print("parrot" in today) #false
+# "in" checks whether one string appears inside another.
+today = "friday"
+print("day" in today)     # True
+print("fri" in today)     # True
+print("thur" in today)    # False
+print("parrot" in today)  # False
