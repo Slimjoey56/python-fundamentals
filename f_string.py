@@ -1,6 +1,5 @@
 #Exploring Python 3.6 f-strings: A Modern Approach to String Formatting
 #different ways to write a string
-from tkinter.font import names
 
 age = 25
 name = "DmonBowHunter"

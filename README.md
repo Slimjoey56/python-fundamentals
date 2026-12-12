@@ -1,49 +1,36 @@
-# Python Fundamentals
+# Python Fundamentals: Strings, Formatting and Operators
 
-A collection of small Python examples and exercises focused on the language's core syntax and string operations.
+**Short, focused Python scripts that build a solid foundation in variables, operators and, above all, strings: slicing, escape characters and every common way to format output.**
 
-## Topics Covered
+![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white) ![Learning repository](https://img.shields.io/badge/type-learning%20exercises-lightgrey)
 
-The repository includes examples involving:
+## Contents
 
-- Variables and basic expressions
-- String values and formatting
-- String slicing, including step and reverse slicing
-- Escape characters and special characters
-- Sequence operators
-- String interpolation and formatted strings
+| Topic | Scripts |
+|---|---|
+| First steps | `helloworld.py`, `variables.py`, `operators.py` |
+| String basics | `strings.py`, `strings2.py`, `string3.py` (negative indexing) |
+| Slicing | `stringslicing.py`, `advanced_string_slicing.py`, `backwards_slicing.py`, `step_slicing.py` |
+| Special characters | `escape_characters.py`, `newline_special_characters.py` |
+| Operators on sequences | `sequence_operators.py` (concatenation, repetition, `in`) |
+| Formatting output | `python2_style_interpolation.py` (`%` formatting), `replacement_fields.py` (`str.format`), `formatting.py` (width, alignment, precision), `f_string.py` |
 
-## Getting Started
-
-### Requirements
-
-- Python 3
-
-Check your installation:
+## Run
 
 ```bash
-python --version
+git clone https://github.com/Slimjoey56/Python-Fundamentals-.git
+cd Python-Fundamentals-
+python step_slicing.py
 ```
 
-Run an individual exercise from the repository directory:
+Each script runs on its own and has comments explaining the concept.
 
-```bash
-python helloworld.py
-python variables.py
-python strings.py
-```
+## Learning path
 
-Some filenames contain spaces; quote those filenames when running them from a terminal.
-
-## How to Use This Repository
-
-Each Python file is a focused example. Read the code, run it, and modify the values to observe how Python evaluates the expression or string operation.
-
-## Scope
-
-This is a learning repository, not a packaged Python library or production application.
+This is the first of my Python foundations repositories:
+**Fundamentals** → [Control Flow](https://github.com/Slimjoey56/Python-Control-Flow) → [Lists and Tuples](https://github.com/Slimjoey56/List-and-Tuples-Python-)
 
 ## Author
 
-Jehosaphat Brobbey Impiani  
-[GitHub profile](https://github.com/Slimjoey56)
+**Jehosaphat Brobbey Impiani**
+[GitHub](https://github.com/Slimjoey56) · [LinkedIn](https://www.linkedin.com/in/jehosaphat-brobbey-impiani-9797b8252/)
