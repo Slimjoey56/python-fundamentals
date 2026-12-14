@@ -18,8 +18,8 @@
 ## Run
 
 ```bash
-git clone https://github.com/Slimjoey56/Python-Fundamentals-.git
-cd Python-Fundamentals-
+git clone https://github.com/Slimjoey56/python-fundamentals.git
+cd python-fundamentals
 python step_slicing.py
 ```
 
@@ -28,7 +28,7 @@ Each script runs on its own and has comments explaining the concept.
 ## Learning path
 
 This is the first of my Python foundations repositories:
-**Fundamentals** → [Control Flow](https://github.com/Slimjoey56/Python-Control-Flow) → [Lists and Tuples](https://github.com/Slimjoey56/List-and-Tuples-Python-)
+**Fundamentals** → [Control Flow](https://github.com/Slimjoey56/Python-Control-Flow) → [Lists and Tuples](https://github.com/Slimjoey56/python-lists-and-tuples)
 
 ## Author
 
